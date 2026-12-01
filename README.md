@@ -1,6 +1,6 @@
 # Hi there, I'm YOUNESS ZYADI 👋
 
-My Other Github for Web 3 Dev : [YOUZY](https://github.com/YOUZYX/)
+My Secondary GitHub Account for Web3 Development : [YOUZY](https://github.com/YOUZYX/)
 
 Welcome to my GitHub profile! Here you'll find my projects, experiments, and contributions to the open-source world. I'm passionate about software development, data science, and building analytical solutions that make a difference.
 
