@@ -61,9 +61,9 @@ Welcome to my GitHub profile! Here you'll find my projects, experiments, and con
 
 ## 📈 GitHub Stats
 
-![ZYADEV's GitHub stats](https://github-readme-stats.vercel.app/api?username=ZYADEV&show_icons=true&theme=default)
+![ZYADEV's GitHub stats](https://github-stats-extended.vercel.app/api?username=ZYADEV&show_icons=true&theme=default)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ZYADEV&layout=compact&theme=default)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ZYADEV&layout=compact&theme=default)
 
 ## 🎯 Current Focus Areas
 
